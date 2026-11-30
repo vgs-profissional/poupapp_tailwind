@@ -1,7 +1,7 @@
 function App() {
 
   return (
-    <div className="bg-black min-h-screen">
+    <div className="bg-neutral-background min-h-screen">
 
     </div>
   )
