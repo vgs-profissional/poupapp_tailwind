@@ -1,5 +1,7 @@
 import { Aside } from "./Components/Aside"
 import { Container } from "./Components/Container"
+import { Main } from "./Components/Main"
+import { SearchInput } from "./Components/SearchInput"
 
 function App() {
 
@@ -8,7 +10,7 @@ function App() {
       <Container>
         <Aside />
         <Main>
-
+          <SearchInput />
         </Main>
       </Container>
     </div>
