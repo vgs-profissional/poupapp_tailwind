@@ -4,12 +4,17 @@ const TAGS = {
     h2: 'h2'
 }
 
+const VARIANT_CLASS = {
+    body: 'm-0 text-base leading-[120%] text-neutral-text',
+    h1: 'm-0 text-[31px] leading-[120%] text-neutral-text font-bold  ',
+    h2: 'm-0 text-neutral-text'
+}
 
 export const Typography = ({ variant, children }) => {
     const Component = TAGS[variant] || TAGS.body
-
+    const className = VARIANT_CLASS[variant] || VARIANT_CLASS.body
     return (
-        <Component >
+        <Component className={className} >
             {children}
         </Component>
     )
