@@ -7,6 +7,9 @@ function App() {
     <div className="bg-neutral-background min-h-screen">
       <Container>
         <Aside />
+        <Main>
+
+        </Main>
       </Container>
     </div>
   )
