@@ -10,7 +10,7 @@ function App() {
       <Container>
         <Aside />
         <Main>
-          <SearchInput />
+          <SearchInput id='q' />
         </Main>
       </Container>
     </div>
