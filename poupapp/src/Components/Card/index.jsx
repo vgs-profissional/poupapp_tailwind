@@ -1,16 +1,30 @@
 const Card = ({ children }) => {
     return (
-        { children }
+        <div className="max-w-108.75 ">
+            {children}
+        </div>
     )
 }
-const CardHeader = ({ children }) => {
+export const CardHeader = ({ children }) => {
     return (
-        { children }
+        <div className="
+        text-xl 
+        text-center
+        font-bold 
+        text-neutral-text 
+        bg-neutral-header 
+        p-4
+        rounded-t-3xl
+        ">
+            {children}
+        </div>
     )
 }
-const CardBody = ({ children }) => {
+export const CardBody = ({ children }) => {
     return (
-        { children }
+        <div className="bg-neutral-surface py-6 px-4 rounded-b-3xl">
+            {children}
+        </div>
     )
 }
 Card.Header = CardHeader
