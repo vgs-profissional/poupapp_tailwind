@@ -1,11 +1,10 @@
-import logo from './assets/logo_poupapp.svg'
+import { Aside } from "./Components/Aside"
+
 function App() {
 
   return (
     <div className="bg-neutral-background min-h-screen">
-      <aside>
-        <img src={logo} alt="Logo da Poupapp" />
-      </aside>
+      <Aside />
     </div>
   )
 }
