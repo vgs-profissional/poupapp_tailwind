@@ -1,6 +1,7 @@
 import { Aside } from "./Components/Aside"
 import Card from "./Components/Card"
 import { Container } from "./Components/Container"
+import { DailyBudget } from "./Components/DailyBudget"
 import { Main } from "./Components/Main"
 import { SearchInput } from "./Components/SearchInput"
 import { Typography } from "./Components/Typography"
@@ -27,7 +28,7 @@ function App() {
                 Orçamento diário disponível:
               </Card.Header>
               <Card.Body>
-                R$200
+                <DailyBudget value={200.45} />
               </Card.Body>
             </Card>
             <Card>
