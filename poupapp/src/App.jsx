@@ -37,7 +37,7 @@ function App() {
                 Progresso da meta financeira
               </Card.Header>
               <Card.Body>
-                <SavingStatus />
+                <SavingStatus percent={35} />
               </Card.Body>
             </Card>
             <Card>
