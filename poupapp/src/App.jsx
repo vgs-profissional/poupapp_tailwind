@@ -3,6 +3,7 @@ import Card from "./Components/Card"
 import { Container } from "./Components/Container"
 import { DailyBudget } from "./Components/DailyBudget"
 import { Main } from "./Components/Main"
+import { SavingStatus } from "./Components/SavingStatus"
 import { SearchInput } from "./Components/SearchInput"
 import { Typography } from "./Components/Typography"
 
@@ -36,7 +37,7 @@ function App() {
                 Progresso da meta financeira
               </Card.Header>
               <Card.Body>
-                R$200
+                <SavingStatus />
               </Card.Body>
             </Card>
             <Card>
