@@ -5,6 +5,7 @@ import { DailyBudget } from "./Components/DailyBudget"
 import { Main } from "./Components/Main"
 import { SavingStatus } from "./Components/SavingStatus"
 import { SearchInput } from "./Components/SearchInput"
+import { TransactionList } from "./Components/TransactionList"
 import { Typography } from "./Components/Typography"
 
 function App() {
@@ -23,7 +24,7 @@ function App() {
               Veja como estão suas finanças hoje.
             </Typography>
           </div>
-          <section>
+          <section className="grid grid-cols-2 items-stretch gap-6 " >
             <Card>
               <Card.Header>
                 Orçamento diário disponível:
@@ -45,7 +46,7 @@ function App() {
                 Movimentação financeira
               </Card.Header>
               <Card.Body>
-                R$200
+                <TransactionList />
               </Card.Body>
             </Card>
             <Card>
@@ -53,7 +54,15 @@ function App() {
                 Minhas contas
               </Card.Header>
               <Card.Body>
-                R$200
+                <p>R$200</p>
+                <p>R$200</p>
+                <p>R$200</p>
+                <p>R$200</p>
+                <p>R$200</p>
+                <p>R$200</p>
+                <p>R$200</p>
+                <p>R$200</p>
+                <p>R$200</p>
               </Card.Body>
             </Card>
           </section>

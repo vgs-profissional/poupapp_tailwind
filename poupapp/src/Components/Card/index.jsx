@@ -1,6 +1,6 @@
 const Card = ({ children }) => {
     return (
-        <div className="max-w-108.75 ">
+        <div className="bg-neutral-surface rounded-3xl flex flex-col ">
             {children}
         </div>
     )
@@ -22,7 +22,7 @@ export const CardHeader = ({ children }) => {
 }
 export const CardBody = ({ children }) => {
     return (
-        <div className="bg-neutral-surface py-6 px-4 rounded-b-3xl">
+        <div className=" py-6 px-4 flex flex-col justify-center grow ">
             {children}
         </div>
     )
