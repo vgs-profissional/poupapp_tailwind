@@ -1,3 +1,4 @@
+import { Banks } from "./Components/Banks"
 import { Aside } from "./Components/Aside"
 import Card from "./Components/Card"
 import { Container } from "./Components/Container"
@@ -54,15 +55,7 @@ function App() {
                 Minhas contas
               </Card.Header>
               <Card.Body>
-                <p>R$200</p>
-                <p>R$200</p>
-                <p>R$200</p>
-                <p>R$200</p>
-                <p>R$200</p>
-                <p>R$200</p>
-                <p>R$200</p>
-                <p>R$200</p>
-                <p>R$200</p>
+                <Banks />
               </Card.Body>
             </Card>
           </section>
