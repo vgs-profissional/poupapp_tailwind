@@ -14,6 +14,8 @@ export const Button = ({ children }) => {
         max-w-57
         py-2.5
         px-6
+        hover:opacity-[0.8]
+        hover:cursor-pointer
         ">
             {children}
         </div>
